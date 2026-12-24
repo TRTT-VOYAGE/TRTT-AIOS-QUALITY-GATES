@@ -16,6 +16,7 @@ Supports repository research, planning, documentation, implementation assistance
 
 </div>
 
+# TRTT AIOS Quality Gates
 Reusable code quality, security, testing and release-readiness checks.
 
 ---
